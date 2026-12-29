@@ -3,7 +3,7 @@
 
 I turn slow, manual processes into digital solutions that people actually use: ERP, CRM, web platforms and AI agents. I follow every project from analysis to user training.
 
-**👉 [View my portfolio](https://davide-pozzobon.github.io/portfolio/?lang=en)**: 15 real projects, with problem, solution and results.
+**👉 [View my portfolio](https://davide-pozzobon.github.io/portfolio/?lang=en)**: real projects, with problem, solution and results.
 
 ### Where to start
 - [Customized CRM: Three Systems in One](https://davide-pozzobon.github.io/portfolio/?lang=en#custom-crm)
